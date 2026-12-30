@@ -1,0 +1,25 @@
+Cameroon GCE Advanced Level papers - non-technical subjects
+
+Subjects and downloaded PDF counts:
+- Accounting: 46
+- Biology: 35
+- Chemistry: 50
+- Computer Science: 82
+- Economics: 72
+- English Language: 22
+- English Literature: 26
+- Food Science: 14
+- French: 38
+- Further Mathematics: 77
+- Geography: 44
+- Geology: 18
+- History: 45
+- ICT: 73
+- Mathematics: 134
+- Philosophy: 36
+- Physics: 54
+- Religious Studies: 22
+- Special Bilingual Education: 3
+
+Total downloaded: 891
+See index.csv for source page and PDF URL.

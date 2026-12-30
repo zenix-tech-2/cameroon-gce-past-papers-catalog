@@ -1,0 +1,23 @@
+Cameroon GCE O Level papers - general subjects only
+
+- Accounting: 2
+- Additional Mathematics: 38
+- Chemistry: 38
+- Commerce: 35
+- Computer Science: 73
+- Economics: 42
+- English Language: 39
+- English Literature: 24
+- Food and Nutrition: 19
+- French: 34
+- Geography: 38
+- History: 36
+- Logic: 18
+- Mathematics: 49
+- Physics: 36
+- Religious Studies: 15
+- Special Bilingual Education: 12
+
+Total downloaded: 548
+Technical/intermediate subjects excluded.
+See index.csv for source page and PDF URL.
