@@ -11,3 +11,8 @@ The full paper files are maintained in the companion local repository because th
 - Technical subjects are excluded.
 
 See `catalog/advanced-level-index.csv` and `catalog/ordinary-level-index.csv` for the source page and direct PDF URL of each paper.
+
+## Live downloads
+
+- Advanced Level general papers: https://github.com/zenix-tech-2/cameroon-gce-past-papers-catalog/releases/download/papers-2026-12-30/Advanced_Level_Papers_Non_Technical.zip
+- Ordinary Level general papers: https://github.com/zenix-tech-2/cameroon-gce-past-papers-catalog/releases/download/papers-2026-12-30/O_Level_Papers_General.zip
